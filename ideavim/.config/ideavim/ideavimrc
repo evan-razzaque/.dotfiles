@@ -28,6 +28,8 @@ set relativenumber
 "" Mappings
 noremap ; :
 map <leader>r :source ~/.config/ideavim/ideavimrc<CR>
+inoremap <C-f> <Right>
+inoremap <C-b> <Left>
 
 " Clipboard
 vnoremap <C-y> "+y
