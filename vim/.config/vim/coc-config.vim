@@ -17,6 +17,7 @@ let g:coc_global_extensions = [
 	\ 'coc-markdown-preview-enhanced',
 	\ '@yaegassy/coc-marksman',
 	\ 'coc-qml',
+	\ 'coc-snippets',
 \]
 
 " Use <c-space> to trigger completion

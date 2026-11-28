@@ -13,6 +13,7 @@
 	"typescript.suggest.completeFunctionCalls": false,
 	"typescript.suggest.autoImports": false,
 	"emmet.includeLanguages": {"blade": "html"},
+	"snippets.textmateSnippetsRoots": ["$HOME/.config/textmate"],
 
 	"[sh]": {
 		"suggest.enableFloat": false
