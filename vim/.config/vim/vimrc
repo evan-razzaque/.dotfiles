@@ -90,3 +90,4 @@ augroup END
 
 silent! source $MYVIMDIR/functions.vim
 silent! source $MYVIMDIR/commands.vim
+silent! source $MYVIMDIR/user_vimrc
